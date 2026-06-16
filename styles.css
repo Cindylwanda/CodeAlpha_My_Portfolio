@@ -1,4 +1,4 @@
-/* Minimal custom styles to match original look */
+
 :root{
   --max-width:1200px;
 }
@@ -8,10 +8,10 @@ body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe
 .backdrop-blur-md{-webkit-backdrop-filter: blur(8px);backdrop-filter: blur(8px);} 
 .rounded-3xl{border-radius:28px;}
 
-/* Make images cover their containers */
+
 img{display:block;}
 
-/* Small responsive tweaks */
+
 @media (max-width:768px){
   .md\:grid-cols-2{grid-template-columns:1fr;}
 }

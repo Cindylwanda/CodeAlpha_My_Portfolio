@@ -1,4 +1,4 @@
-// Smooth scrolling for anchor links
+
 document.addEventListener('click', function(e){
   const a = e.target.closest('a[href^="#"]');
   if(!a) return;
